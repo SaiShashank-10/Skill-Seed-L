@@ -125,7 +125,7 @@ class AppTheme {
     ),
 
     // Card theme with organic shapes and subtle elevation
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: cardLight,
       elevation: 2.0, // Material elevation level 2
       shadowColor: shadowLight,
@@ -302,7 +302,7 @@ class AppTheme {
     ),
 
     // Tab bar theme for educational content organization
-    tabBarTheme: TabBarTheme(
+    tabBarTheme: TabBarThemeData(
       labelColor: primaryLight,
       unselectedLabelColor: textSecondaryLight,
       indicatorColor: primaryLight,
@@ -429,7 +429,7 @@ class AppTheme {
       centerTitle: false,
       titleSpacing: 16,
     ),
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       color: cardDark,
       elevation: 2.0,
       shadowColor: shadowDark,
@@ -585,7 +585,7 @@ class AppTheme {
       inactiveTrackColor: primaryDark.withAlpha(77),
       trackHeight: 4.0,
     ),
-    tabBarTheme: TabBarTheme(
+    tabBarTheme: TabBarThemeData(
       labelColor: primaryDark,
       unselectedLabelColor: textSecondaryDark,
       indicatorColor: primaryDark,
